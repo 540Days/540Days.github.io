@@ -180,17 +180,17 @@ void loop() {
       mpu.dmpGetYawPitchRoll(ypr, &q, &gravity);
       mpu.dmpGetGyro(gyro, FIFOBuffer);
       Serial.print("ypr\t");
-      Serial.print(ypr[0] * 180/M_PI);
-      Serial.print("\t");
+      //Serial.print(ypr[0] * 180/M_PI);
+      //Serial.print("\t");
       Serial.print(ypr[1] * 180/M_PI);
       Serial.print("\t");
-      Serial.print(ypr[2] * 180/M_PI);
-      Serial.print("\t");
-      Serial.print(gyro[0]);
-      Serial.print("\t");
-      Serial.print(gyro[1]);
-      Serial.print("\t");
-      Serial.println(gyro[2]);
+      //Serial.print(ypr[2] * 180/M_PI);
+      //Serial.print("\t");
+      //Serial.print(gyro[0]);
+      //Serial.print("\t");
+      Serial.println(gyro[1]);
+      //Serial.print("\t");
+      //Serial.println(gyro[2]);
 
     #endif
 
